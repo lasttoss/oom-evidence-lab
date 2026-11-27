@@ -75,7 +75,7 @@ So every occurrence starts from zero.
 With a 4 GB heap and one OOM every 3 months, the leak rate is roughly **45 MB/day** — clearly
 visible on a weekly chart. If nobody sees it, that is a monitoring failure, not a slow leak.
 
-## Four kinds of OOM — and why the distinction matters
+## Six kinds of OOM — and why the distinction matters
 
 | Case | Kind | Decisive signal | What "fixing it" means |
 |---|---|---|---|
